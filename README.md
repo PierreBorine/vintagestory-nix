@@ -125,9 +125,3 @@ for more infos
   };
 }
 ```
-
-## Installing mods with Nix
-
-This flake does not provide a way to declaratively install mods with Nix.
-Fortunately for you, [vs2nix](https://github.com/dtomvan/vs2nix) is another
-Vintage Story flake that packages the top 500 mods of modDB.
