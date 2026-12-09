@@ -2,6 +2,18 @@ builders: {
   builder = builders.mkVintageStoryV2;
   versions = [
     {
+      version = "1.21.0-pre.1";
+      hash = "sha256-ebNkZ1BLFD9U927DcitEJPwXfK/4Z7TGtPCPbC35VGM=";
+    }
+    {
+      version = "1.21.0-pre.2";
+      hash = "sha256-KxOVEUvVLsSWptWMVpb2JhxtrCzQMWYCb1tkfUDZWLg=";
+    }
+    {
+      version = "1.21.0-pre.3";
+      hash = "sha256-E1T5UxXlgUhWRkxOX9WvHSDTsxzRh9mwqnrFE9/CeAw=";
+    }
+    {
       version = "1.21.0-rc.1";
       hash = "sha256-TALcccfOUYFaZTEl4Mf0DeWlpuLB81vTrf/JK0O1UgY=";
     }
