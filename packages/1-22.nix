@@ -93,5 +93,9 @@ builders: {
       version = "1.22.7";
       hash = "sha256-gUDwMAW2f/hWQNBPqN+iK+bLkTuN1BStCmw/6jlMhbM=";
     }
+    {
+      version = "1.22.8";
+      hash = "sha256-3xzuxJ7z7PR+Ha3Lnz8qoX0YUJvnanBtUikHYAA5CBI=";
+    }
   ];
 }
