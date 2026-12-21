@@ -7,13 +7,13 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "rustique";
-  version = "0.6.0";
+  version = "0.6.3";
 
   src = fetchFromGitHub {
     owner = "Tekunogosu";
     repo = "Rustique";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-f8QtVzdWnKp+5hGi+y+XRyVq3Ai10u9GEmJKitM1DZQ=";
+    hash = "sha256-vhDTZwEtLD0409tXik++URmIblI7RviBXSpJP6cuB68=";
   };
 
   nativeBuildInputs = [
