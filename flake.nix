@@ -1,7 +1,7 @@
 {
   description = "A flake to help you on your Vintage Story journey on NixOS";
 
-  inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+  inputs.nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
 
   outputs = {
     self,
