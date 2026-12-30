@@ -37,7 +37,7 @@ nix flake show git+https://codeberg.org/PierreBorine/vintagestory-nix
 [wiki](https://wiki.vintagestory.at/Modding:VS_Model_Creator)
 - **MVL** (MIT) - [github](https://github.com/scgm0/MVL) -
 [moddb](https://mods.vintagestory.at/mvl) -
-[module](https://github.com/PierreBorine/vintagestory-nix/tree/master/tools#mvl)
+[module](./tools/README.md#mvl)
 
 > [!TIP]
 > [Lithic](https://github.com/NotAShelf/lithic) is a fork of Rustique with a GUI.
@@ -68,7 +68,7 @@ Add the overlay
 
 ### Vintage Story packages
 
-See the [relevant README](https://codeberg.org/PierreBorine/vintagestory-nix/src/branch/testing/packages)
+See the [relevant README](./packages/README.md)
 for more complete docs.
 
 ```nix
@@ -84,7 +84,7 @@ for more complete docs.
 
 ### Modding Tools
 
-See the [relevant README](https://codeberg.org/PierreBorine/vintagestory-nix/src/branch/testing/tools)
+See the [relevant README](/tools/README.md)
 for more complete docs.
 
 ```nix
@@ -110,7 +110,7 @@ for more complete docs.
 
 ### Server Module
 
-See the [module file](https://codeberg.org/PierreBorine/vintagestory-nix/src/branch/testing/module/default.nix)
+See the [module file](./module/default.nix)
 for more infos
 
 ```nix
